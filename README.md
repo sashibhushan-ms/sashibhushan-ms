@@ -8,14 +8,15 @@ Currently exploring **Machine Learning, Computer Vision, and Intrusion Detection
 
 ---
 
-## 🚀 Skills & Technologies
+## 🛠️ Skills / Tech Stack
 
 ### 💻 Programming
 - Python  
 - JavaScript  
+- Kotlin  
 
 ### 🤖 AI / ML
-- Machine Learning basics  
+- Machine Learning  
 - Computer Vision  
 - TensorFlow  
 - PyTorch  
@@ -25,13 +26,19 @@ Currently exploring **Machine Learning, Computer Vision, and Intrusion Detection
 - Intrusion Detection Systems (IDS)  
 - Network Traffic Analysis  
 
+### 🧰 Tools & Platforms
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
 ---
 
-## 📌 Projects
+## 📌 Pinned Projects
 
-
-
-⭐ **Biometric Spoof Detection (Mini Project) Ongoing**  
+⭐ **Biometric Spoof Detection (Mini Project | Ongoing)**  
 - Detects spoof attacks in biometric systems  
 - Implemented using **Liquid Neural Networks (LNN)**  
 - Focuses on improving security against fake biometric inputs  
@@ -39,13 +46,21 @@ Currently exploring **Machine Learning, Computer Vision, and Intrusion Detection
 ⭐ **Proactive WiFi Guardian**  
 - Backend-based Intrusion Detection System  
 - Monitors network traffic to detect suspicious activities  
-- Built using Python with packet analysis techniques 
+- Built using Python with packet analysis techniques  
 
 ⭐ **Student–Teacher Android Application**  
 - Kotlin-based Android app for academic management  
 - Role-based access for students and teachers  
 - Excel-based data import for efficient record handling  
 - Displays student profile, marks, and attendance  
+
+---
+
+## 📊 GitHub Stats
+
+![Sashibhushan's GitHub stats](https://github-readme-stats.vercel.app/api?username=sashibhushan-ms&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sashibhushan-ms&layout=compact&theme=tokyonight)
 
 ---
 
@@ -59,8 +74,8 @@ Currently exploring **Machine Learning, Computer Vision, and Intrusion Detection
 
 ## 📫 Connect With Me
 
-🔗 **LinkedIn:**  www.linkedin.com/in/sashibhushan-m-s
-📧 **Email:** sashibhushan2006@gmail.com 
+🔗 **LinkedIn:** https://www.linkedin.com/in/sashibhushan-m-s  
+📧 **Email:** sashibhushan2006@gmail.com  
 
 ---
 
